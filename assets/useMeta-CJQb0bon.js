@@ -1,0 +1,1 @@
+import{r as a}from"./vendor-B5pHSAWI.js";function m({title:t,description:n}){a.useEffect(()=>{document.title=t;let e=document.querySelector('meta[name="description"]');e||(e=document.createElement("meta"),e.name="description",document.head.appendChild(e)),e.content=n},[t,n])}export{m as u};
