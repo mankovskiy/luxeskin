@@ -1,9 +1,10 @@
 import { Link } from "react-router-dom";
+import hero from "../images/hero.jpg";
 
-const HERO_WEBP =
-  "https://images.pexels.com/photos/3808217/pexels-photo-3808217.jpeg?auto=compress&cs=tinysrgb&w=800&fm=webp";
-const HERO_JPEG =
-  "https://images.pexels.com/photos/3808217/pexels-photo-3808217.jpeg?auto=compress&cs=tinysrgb&w=800";
+// const HERO_WEBP =
+//   "https://images.pexels.com/photos/3808217/pexels-photo-3808217.jpeg?auto=compress&cs=tinysrgb&w=800&fm=webp";
+// const HERO_JPEG = `${import.meta.env.BASE_URL}images/hero.jpg`;
+// "https://images.pexels.com/photos/3808217/pexels-photo-3808217.jpeg?auto=compress&cs=tinysrgb&w=800";
 
 export default function Hero() {
   return (
@@ -65,15 +66,16 @@ export default function Hero() {
 
           <div className="relative h-96 md:h-full animate-slideUp">
             <picture>
-              <source srcSet={HERO_WEBP} type="image/webp" />
+              {/* <source srcSet={HERO_WEBP} type="image/webp" /> */}
               <img
-                src={HERO_JPEG}
+                src={hero}
                 alt="Professional aesthetic treatment being performed at Luminé clinic"
                 className="w-full h-full object-cover rounded-lg shadow-2xl"
                 // fetchPriority="high"
                 width="800"
                 height="600"
                 decoding="sync"
+                loading="eager"
               />
             </picture>
             <div

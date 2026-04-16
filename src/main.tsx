@@ -10,7 +10,7 @@ if ("scrollRestoration" in window.history) {
 }
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/luxeskin">
       <ScrollToTop />
       <App />
     </BrowserRouter>
