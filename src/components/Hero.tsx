@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import hero from "../images/hero.jpg";
+import heroImage from "../images/hero.jpg";
 
 // const HERO_WEBP =
 //   "https://images.pexels.com/photos/3808217/pexels-photo-3808217.jpeg?auto=compress&cs=tinysrgb&w=800&fm=webp";
@@ -68,7 +68,7 @@ export default function Hero() {
             <picture>
               {/* <source srcSet={HERO_WEBP} type="image/webp" /> */}
               <img
-                src={hero}
+                src={heroImage}
                 alt="Professional aesthetic treatment being performed at Luminé clinic"
                 className="w-full h-full object-cover rounded-lg shadow-2xl"
                 // fetchPriority="high"
