@@ -34,7 +34,7 @@ export default function Navbar() {
               aria-label="Luminé – go to homepage"
             >
               <span className="text-2xl font-light tracking-tight text-accent hover:text-accent/80 transition-colors">
-                Luminé
+                Luxeskin
               </span>
             </Link>
 
